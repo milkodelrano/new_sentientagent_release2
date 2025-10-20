@@ -1,0 +1,21 @@
+{
+  "name": "sentient-agent",
+  "version": "1.0.0",
+  "description": "Sentient Agent - AI-powered chat interface",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "build": "echo 'No build step required for static site'",
+    "start": "npx serve . -l 3000",
+    "vercel-build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["ai", "chat", "sentient", "agent"],
+  "author": "Ransen",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
